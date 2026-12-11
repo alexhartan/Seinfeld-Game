@@ -6,7 +6,7 @@ Play: open `index.html` in a browser.
 
 - 26 lines, easiest first. The deck reshuffles when it runs out.
 - A wrong answer costs a heart. Three hearts per flight.
-- Wall hits bounce the plane. They cost no heart.
+- Wall hits also cost a heart.
 - Speed climbs over time, so there is less time to read.
 - Desktop: steer with the mouse or arrow keys. Press T for flight tuning.
 - Mobile (landscape): swipe to steer.
